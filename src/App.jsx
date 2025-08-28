@@ -57,11 +57,11 @@ function App() {
   };
 
   return (
-    <main className="flex flex-col items-center justify-between min-h-screen h-fit bg-gray-100 text-black font-medium">
-      <Closing text="To do List" />
+    <main className="flex flex-col items-center justify-between min-h-screen h-fit bg-gray-100 text-black font-medium px-6">
+      <Closing text="To do List"/>
 
-      <div className=" flex-col flex justify-center items-center my-20 border-3 p-5 rounded-3xl w-fit bg-gray-200 shadow-2xl">
-        <div className="justify-center items-center flex flex-row w-full max-w-[900px] gap-7">
+      <div className=" flex-col flex justify-center items-center my-20 border-3 p-5 rounded-3xl w-full max-w-[1000px] bg-gray-200 shadow-2xl">
+        <div className="justify-center items-center flex flex-col md:flex-row w-full max-w-[900px] gap-7">
           <Input
             label="Judul"
             name="title"

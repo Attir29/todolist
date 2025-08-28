@@ -16,7 +16,7 @@ export default function Button({
     <button
       type={type}
       onClick={onClick}
-      className={`${base} ${styles[variant]}`}
+      className={`${base} ${styles[variant]} w-full`}
     >
       {children}
     </button>
